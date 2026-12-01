@@ -16,3 +16,4 @@ text = ""
 
 [node name="RAIKA" parent="." index="2" unique_id=1239789849 instance=ExtResource("res://raika.tscn")]
 position = Vector2(152, 243)
+speed = 100
