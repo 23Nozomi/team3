@@ -1,0 +1,7 @@
+[gd_scene format=3 uid="uid://e3nrb5fik6x3"]
+
+[ext_resource type="Script" uid="uid://habrhbiy44nw" path="res://meiro.gd" id="2_hw7t7"]
+[ext_resource type="PackedScene" uid="uid://6o7fxp26ru0v" path="res://world.tscn" id="res://world.tscn"]
+
+[node name="MEIRO" unique_id=1137961271 instance=ExtResource("res://world.tscn")]
+script = ExtResource("2_hw7t7")
