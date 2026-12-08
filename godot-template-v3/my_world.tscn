@@ -13,6 +13,8 @@ script = ExtResource("2_1u75a")
 texture = ExtResource("3_1u75a")
 
 [node name="Label" parent="CanvasLayer" parent_id_path=PackedInt32Array(1596799062) index="0" unique_id=358788487]
+visible = false
+offset_bottom = 88.0
 text = ""
 
 [node name="RAIKA" parent="." index="2" unique_id=1239789849 instance=ExtResource("res://raika.tscn")]
