@@ -17,6 +17,15 @@ text = ""
 
 [node name="RAIKA" parent="." index="2" unique_id=1239789849 instance=ExtResource("res://raika.tscn")]
 position = Vector2(152, 243)
+scale = Vector2(0.6, 0.6)
 speed = 100
 
 [node name="MEIRO" parent="." index="3" unique_id=1888575005 instance=ExtResource("res://meiro.tscn")]
+grid_width = 11
+grid_height = 7
+cell_size = 56
+wall_color = Color(0.1, 0.14, 0.28, 0.95)
+wall_border_color = Color(0.35, 0.55, 0.9, 0.8)
+path_color = Color(0.92, 0.96, 1, 0.28)
+start_color = Color(0.25, 0.85, 0.55, 0.55)
+goal_color = Color(0.95, 0.75, 0.2, 0.7)
